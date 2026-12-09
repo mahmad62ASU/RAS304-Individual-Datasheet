@@ -1,11 +1,7 @@
-# RAS 304 Temperature-Control Datasheet
+# Team 103 pitch-axis motor controller
 
-Muhammad Ayaan Ahmad · Team 103 · October 29, 2026
+Muhammad Ayaan Ahmad · RAS 304 · ASU Polytechnic
 
-Seven-page static individual datasheet for the proposed thermal-control subsystem in the modular, computer-connected two-degree-of-freedom robotic arm.
+Individual datasheet for the pitch-axis brushed DC motor driver, current-sense circuit and latched overcurrent shutdown. Open index.html or serve the repository root with a static HTTP server.
 
-Open index.html or serve this directory. No dependencies or build step. thermal.css and thermal.js provide responsive styling, local search, and explicitly illustrative control/power previews.
-
-Design status: proposed reference circuit; no new temperature PCB, ERC, DRC, firmware build, calibration or bench measurements are claimed. Example thermal thresholds require team approval. Earlier optical/pitch documents remain separately labeled in review.html.
-
-No analytics, remote scripts or real hardware connection.
+The bench review records observed motor motion and distinguishes the fault-line test from measurement of the actual trip current. The shared fault and master UART interfaces are described on the block diagram page.

@@ -1,10 +1,11 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pitch Axis Schematic · Ayaan Ahmad · RAS 304</title><meta name="description" content="Pitch-axis motor controller schematic and PCB for RAS 304, Team 103. KiCad drawings, parts, and verification."><meta name="theme-color" content="#172b30"><link rel="icon" href="thermal-mark.svg" type="image/svg+xml"><link rel="stylesheet" href="pitch-design.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><a class="brand" href="index.html"><img src="thermal-mark.svg" alt="" width="36" height="36"><span>AYAAN AHMAD<small>RAS 304 / PITCH AXIS</small></span></a><div class="top-links"><a href="https://ras304-f26-103.github.io/" target="_blank" rel="noopener">Team 103 ↗</a></div></header><div class="site-layout"><aside class="sidebar"><div><p class="sidebar-label">INDIVIDUAL DATASHEET</p><nav aria-label="Design sections"><a href="index.html" class="nav-link "><span>01</span>Overview<b>↗</b></a><a href="block-diagram.html" class="nav-link "><span>02</span>Block diagram<b>↗</b></a><a href="components.html" class="nav-link "><span>03</span>Component selection<b>↗</b></a><a href="bom.html" class="nav-link "><span>04</span>Bill of materials<b>↗</b></a><a href="schematic.html" class="nav-link active" aria-current="page"><span>05</span>Schematic<b>↗</b></a><a href="thermal-power.html" class="nav-link "><span>06</span>Power budget<b>↗</b></a><a href="review.html" class="nav-link "><span>07</span>Review & resources<b>↗</b></a><a href="pcb.html" class="nav-link "><span>08</span>PCB Design<b>↗</b></a></nav></div><div class="sidebar-bottom"><span class="tag"><i></i> TEAM 103 / NODE 2</span><p>Arizona State University<br>Fall 2026 · Team 103</p><a href="https://github.com/mahmad62asu/RAS304-Individual-Datasheet" target="_blank" rel="noopener">View repository ↗</a></div></aside><main id="main">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Schematic · Pitch-axis motor control · Muhammad Ayaan Ahmad</title><meta name="description" content="Pitch-axis motor controller schematic and PCB for RAS 304, Team 103. KiCad drawings, parts, and verification."><meta name="theme-color" content="#172b30"><link rel="icon" href="pitch-mark.svg" type="image/svg+xml"><link rel="stylesheet" href="pitch-design.css"><script defer src="pitch.js"></script></head><body id="top"><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><a class="brand" href="index.html"><img src="pitch-mark.svg" alt="" width="36" height="36"><span>AYAAN AHMAD<small>RAS 304 / PITCH AXIS</small></span></a><div class="top-links"><a href="https://ras304-f26-103.github.io/" target="_blank" rel="noopener">Team 103 ↗</a> <button id="search-open" type="button">Search</button></div></header><div class="site-layout"><aside class="sidebar"><div><p class="sidebar-label">INDIVIDUAL DATASHEET</p><nav aria-label="Design sections"><a href="index.html" class="nav-link">Overview</a><a href="block-diagram.html" class="nav-link">Block diagram</a><a href="components.html" class="nav-link">Component selection</a><a href="bom.html" class="nav-link">Bill of materials</a><a href="schematic.html" class="nav-link active" aria-current="page">Schematic</a><a href="power-budget.html" class="nav-link">Power budget</a><a href="review.html" class="nav-link">Bench review</a><a href="pcb.html" class="nav-link">PCB design</a></nav></div><div class="sidebar-bottom"><span class="tag"><i></i> TEAM 103 / PITCH AXIS</span><p>Arizona State University<br>Fall 2026 · Team 103</p><a href="https://github.com/mahmad62asu/RAS304-Individual-Datasheet" target="_blank" rel="noopener">View repository ↗</a></div></aside><main id="main">
+
 <header class="page-heading">
   <p class="eyebrow">Team 103 · Node 2 · Revision 1.2</p><h1>Schematic</h1><p class="intro">Pitch-axis motor control and hardware fault shutdown.</p>
 </header>
 <section class="section" id="overview">
   <h2>Overview</h2>
-  <p>The pitch-axis board controls the brushed DC motor for Team 103’s robotic arm. A PIC18F57Q43 Curiosity Nano receives commands from the team bus, reads motor current, and controls the DRV8871 H-bridge. The board can shut off the motor if it detects a fault.</p>
+  <p>The pitch-axis board controls the brushed DC motor for Team 103’s robotic arm. A PIC18F57Q43 Curiosity Nano reads motor current and controls the DRV8871 H-bridge. The board can shut off the motor if it detects a fault.</p>
   <figure>
     <a href="Pitch-Axis-Schematic.pdf" class="diagram-link" aria-label="Open the full-size pitch-axis schematic">
       <img src="Pitch-Axis-Schematic.png" alt="KiCad schematic for the Team 103 pitch-axis motor board">
@@ -16,7 +17,7 @@
   <h2>Schematic Sections</h2>
   <div class="table-wrap"><table><thead><tr><th scope="col">Section</th><th scope="col">What it does</th><th scope="col">Key parts</th></tr></thead><tbody>
 <tr><td>Power and protection</td><td>The 9–12 V input powers the motor driver. The regulator supplies 5 V to the control circuit.</td><td>J1, F1, F2, D1, D2, U1 (LM7805T)</td></tr>
-<tr><td>Microcontroller</td><td>Reads team commands and motor current, then sends speed and direction commands to the driver circuit.</td><td>U2 (PIC18F57Q43 Curiosity Nano)</td></tr>
+<tr><td>Microcontroller</td><td>Reads the current-sense voltage and the local controls. RC2 and RC3 command opposite directions through the hardware enable gates.</td><td>U2 (PIC18F57Q43 Curiosity Nano)</td></tr>
 <tr><td>Motor drive</td><td>The H-bridge controls motor direction and speed. J6 connects the two motor wires.</td><td>U3 (DRV8871), JP5, J6</td></tr>
 <tr><td>Current measurement</td><td>The shunt measures driver return current. An amplifier and low-pass filter prepare the signal for the ADC.</td><td>R3, U4A, R4–R6, C8</td></tr>
 <tr><td>Fault shutdown</td><td>A comparator detects overcurrent. The latch and logic gates block both motor inputs during a fault until the controller rearms the circuit.</td><td>U5A–U8, Q1, JP4, JP6</td></tr>
@@ -35,7 +36,7 @@
 <tr><td>PWM_REV</td><td>RC3</td><td>8</td><td>Reverse PWM to motor input logic</td></tr>
 <tr><td>UART_RX</td><td>RC7</td><td>19</td><td>Receives main-controller data through J4 pin 1</td></tr>
 <tr><td>UART_TX</td><td>RC6</td><td>13</td><td>Sends data to the main controller through J4 pin 2</td></tr>
-<tr><td>HEARTBEAT</td><td>RD0</td><td>20</td><td>Blue heartbeat LED</td></tr>
+<tr><td>HEARTBEAT</td><td>RD0</td><td>20</td><td>D6 status LED (red on the assembled board)</td></tr>
 <tr><td>BUTTON_N</td><td>RD1</td><td>21</td><td>Active-low debug or arm button</td></tr>
 <tr><td>FAULT_N</td><td>RD2</td><td>22</td><td>Shared active-low fault input</td></tr>
 <tr><td>SW_FAULT</td><td>RD3</td><td>23</td><td>Software fault output to Q1</td></tr>
@@ -44,9 +45,9 @@
 <section class="section" id="design-notes">
   <h2>Design Notes</h2>
   <p>Revision 1.2 adds JP7, a two-pin jumper between VOFF and ground, for external 5 V operation through JP1/VTG. The drawing is arranged in compact functional sections.</p>
-  <p>All 15 capacitors are non-polar. C1 is Nichicon UVP1V471MHD (470 µF, 35 V bipolar), C7 is UVP1V101MPD (100 µF, 35 V bipolar), and C4 is TDK C3225X7R1E106K250AC (10 µF, 25 V ceramic). The remaining capacitors are ceramic.</p>
+  <p>The released schematic specifies 15 non-polar capacitors. C1 is Nichicon UVP1V471MHD (470 µF, 35 V bipolar), C7 is UVP1V101MPD (100 µF, 35 V bipolar), and C4 is TDK C3225X7R1E106K250AC (10 µF, 25 V ceramic). The remaining capacitors are ceramic.</p>
   <p>The saved schematic ERC reports 0 errors and 0 warnings. The report records the configured ignored checks; this is not a bench-test result.</p>
-  <p>The current-sense amplifier has a gain of 21. R6 and C8 filter the signal at about 1.59 kHz before the ADC.</p>
+  <p>The current-sense amplifier has a gain of 21. The assembled board uses 43 kΩ for R7 in place of the drawing’s 39 kΩ. See the <a href="power-budget.html">trip calculation</a>. R6 and C8 filter the signal at about 1.59 kHz before the ADC.</p>
   <p>J4 uses pin 1 for RX, pin 2 for TX and pin 8 for ground; pins 3–7 are unused. The main board must provide complementary TX/RX directions. Its published pin mapping does not yet establish those directions, so confirm them with the team before hookup.</p>
 </section>
 <section class="section" id="resources">
@@ -57,4 +58,4 @@
   </div>
   <p><a href="Parts-and-Reasons.html">Parts list and reasons</a> · <a href="Bill-of-Materials.csv" download>Bill of materials CSV</a> · <a href="ERC-Report.txt">ERC report</a></p>
 </section>
-<nav class="page-nav" aria-label="Previous and next page"><a href="bom.html"><small>← PREVIOUS</small><strong>Bill of materials</strong></a><a href="pcb.html"><small>NEXT →</small><strong>PCB Design</strong></a></nav><footer><span>Muhammad Ayaan Ahmad · Team 103</span><span>Updated 16 Nov 2026 <a href="#top" aria-label="Back to top">↑</a></span></footer></main></div><span id="top"></span></body></html>
+<footer><span>Muhammad Ayaan Ahmad · RAS 304 · Team 103</span><a href="#top">Back to top</a></footer></main></div><dialog id="search-dialog" aria-labelledby="search-label"><label id="search-label" for="query">Search this datasheet</label><input id="query" type="search"><button id="search-close" type="button">Close</button><ul id="matches"></ul></dialog></body></html>
