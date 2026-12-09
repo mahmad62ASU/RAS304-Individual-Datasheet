@@ -14,3 +14,6 @@ button:disabled{opacity:.55;cursor:default}
 
 .bench-video video { display: block; width: 100%; max-height: min(70vh, 650px); background: #172b30; }
 .bench-photos img { display: block; width: 100%; height: auto; }
+
+.bench-board-detail { display: block; width: 100%; height: auto; overflow: hidden; border: 1px solid #d8ded5; border-radius: 5px; }
+#led-guide th[scope="row"] { text-transform: none; letter-spacing: normal; font-size: inherit; }

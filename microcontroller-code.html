@@ -9,8 +9,24 @@
 </figure>
 <div class="gallery bench-photos">
   <figure><a href="media/board-4188.webp"><img src="media/board-4188.webp" width="1536" height="2048" loading="lazy" alt="Assembled green PCB with a small DC motor connected by red and black leads"></a><figcaption>The two motor leads connect to the blue screw terminal at J6.</figcaption></figure>
-  <figure><a href="media/board-4190.webp"><img src="media/board-4190.webp" width="1536" height="2048" loading="lazy" alt="Top view of the pitch-axis PCB showing the PIC module, fuse holders and motor terminal"></a><figcaption>Top view of the assembled board. The red Curiosity Nano carries the PIC18F57Q43.</figcaption></figure>
+  <figure>
+    <a href="media/board-4190.webp" aria-label="Open the full-resolution board photo">
+      <svg class="bench-board-detail" viewBox="425 0 1260 1370" role="img" aria-labelledby="board-detail-title">
+        <title id="board-detail-title">Pitch-axis board with D4 through D7 across the top and the red Curiosity Nano along the bottom</title>
+        <image href="media/board-4190.webp" width="1536" height="2048" transform="translate(0 1536) rotate(-90)"/>
+      </svg>
+    </a>
+    <figcaption>Across the top edge, from left to right, are D4, D5, D6 and D7. LED0 is on the red Curiosity Nano at the bottom, next to SW0.</figcaption>
+  </figure>
 </div></section>
+<section id="led-guide" aria-labelledby="led-title"><h2 id="led-title">What the LEDs show</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">LED</th><th scope="col">What to look for during the demo</th></tr></thead><tbody>
+<tr><th scope="row">D4 · Input power</th><td>Amber means power has reached the protected input rail from the barrel jack.</td></tr>
+<tr><th scope="row">D5 · Logic power</th><td>Green means the 5 V logic rail has power. A meter gives the actual voltage.</td></tr>
+<tr><th scope="row">D6 · PIC status</th><td>The red LED flashes seven times with LED0 at startup. A short blink each second means idle with the fault line clear. It stays on during a motor command or while the fault test arms the latch. Rapid blinking after the test indicates a recorded trip or lockout.</td></tr>
+<tr><th scope="row">D7 · Drive latch</th><td>On means the latch is disarmed and blocks the motor commands. Off means the latch is armed. The motor still needs a drive command to turn.</td></tr>
+<tr><th scope="row">LED0 · Nano status</th><td>While idle, count the flashes. One or two means forward. Three or four means reverse. LED0 stays on while driving. A steady LED0 <em>with D6 flashing rapidly</em> is the signature of a completed fault-line test.</td></tr>
+</tbody></table></div></section>
 <section><h2>Verification firmware</h2>
 <div class="download-list"><a href="Pitch-Axis-Verification-Firmware.zip" download><span><b>Download the verification code</b><small>XC8 source and programmable HEX for both builds · ZIP</small></span><span aria-hidden="true">↓</span></a></div>
 <p>I got the motor turning on the PCB at 80% duty. The ZIP includes that duty setting in <code>SOLO_HOLD</code>. The presentation build, <code>SOLO100</code>, raises the higher setting to 100%. Both start with the motor stopped.</p></section>
