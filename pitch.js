@@ -7,6 +7,7 @@ const sections = [
   ['Schematic', 'schematic.html', 'Circuit, pin map, test points and schematic PDF'],
   ['Power budget', 'power-budget.html', 'Motor supply, logic supply, current sense gain and trip threshold'],
   ['Bench review', 'review.html', 'Motor test, LEDs, jumper settings, source code and HEX'],
+  ['Microcontroller Code', 'microcontroller-code.html', 'Individual hardware verification, bidirectional motor, buttons, PIC firmware ZIP and live checkoff'],
   ['PCB design', 'pcb.html', 'Board layout, layers, DRC, KiCad and fabrication files']
 ];
 const dialog = document.querySelector('#search-dialog');
