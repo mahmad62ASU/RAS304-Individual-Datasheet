@@ -11,3 +11,6 @@ button:disabled{opacity:.55;cursor:default}
 #model-current{display:block;width:min(100%,480px);margin:12px 0}
 #model-state,#trip-estimate{display:inline-block;font-weight:600;margin:.65em .8em .65em 0}
 @media print{.topbar,.sidebar,.skip-link,footer,.download-list,.page-nav,dialog,#model-rearm{display:none!important}.site-layout{display:block}main{padding:0}body{font:11pt/1.4 sans-serif;color:#192b27;background:white}.page-heading{margin-bottom:14px;padding-bottom:8px}h1{font-size:24pt}h2{font-size:16pt}section{margin-bottom:16px}td,th{font-size:9pt;padding:5px}tr,figure{break-inside:avoid}.table-wrap{overflow:visible}.intro{font-size:11pt}select{appearance:none;border:0}}
+
+.bench-video video { display: block; width: 100%; max-height: min(70vh, 650px); background: #172b30; }
+.bench-photos img { display: block; width: 100%; height: auto; }
