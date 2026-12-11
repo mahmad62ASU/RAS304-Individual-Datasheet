@@ -1,7 +1,7 @@
-# Team 103 pitch-axis motor controller
+# Team 103 DC motor controller
 
 Muhammad Ayaan Ahmad · RAS 304 · ASU Polytechnic
 
-Individual datasheet for the pitch-axis brushed DC motor driver, current-sense circuit and latched overcurrent shutdown. Open index.html or serve the repository root with a static HTTP server.
+The board was designed for pitch and is proposed for the motor at the tool end of the arm. The PCB and serial reply retain the original PITCH name. The board measures the return current of its own driver and can disable the drive at J6.
 
-The bench review records observed motor motion and distinguishes the fault-line test from measurement of the actual trip current. The shared fault and master UART interfaces are described on the block diagram page.
+Open index.html to read the individual report. The Resources page contains the XC8 project, the editable KiCad drawing and the original fabrication files. The Microcontroller Code page separates the standalone motor and fault tests from proposed team communication.

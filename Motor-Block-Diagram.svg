@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 770" width="1040" height="770" role="img"><title>Team 103 | Tool motor and current trip</title><desc>The PIC commands one driver at J6. Shunt feedback goes to the ADC and a comparator that clears an independent latch.</desc><rect width="100%" height="100%" fill="#fff"/>
+<text x="32" y="38" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="25" font-weight="700" fill="#223440">Motor drive and local protection</text>
+<text x="1005" y="38" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#20685b">MAA PITCH AXIS   /   TEAM 103</text>
+<rect x="30" y="70" width="270" height="86" rx="4" fill="#e8f2ec" stroke="#407665" stroke-width="1.7"/>
+<text x="165.0" y="107.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#223440">J1  ·  9–12 V DC</text>
+<text x="165.0" y="131.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">F1, D1 and D2</text>
+<rect x="385" y="70" width="269" height="86" rx="4" fill="#e8f2ec" stroke="#407665" stroke-width="1.7"/>
+<text x="519.5" y="107.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#223440">F2 and U1  ·  5 V</text>
+<text x="519.5" y="131.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">PIC, analog and logic</text>
+<rect x="740" y="70" width="267" height="86" rx="4" fill="#e8f2ec" stroke="#407665" stroke-width="1.7"/>
+<text x="873.5" y="107.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#223440">JP5  ·  motor supply</text>
+<text x="873.5" y="131.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">From protected input</text>
+<polyline points="300,113 385,113" fill="none" stroke="#20685b" stroke-width="2.1" stroke-linejoin="round"/>
+<polygon points="385,113 373.0,118.0 373.0,108.0" fill="#20685b"/>
+<polyline points="342,113 342,59 878,59 878,70" fill="none" stroke="#20685b" stroke-width="2.1" stroke-linejoin="round"/>
+<polygon points="878,70 873.0,58.0 883.0,58.0" fill="#20685b"/>
+<polyline points="875,156 875,236" fill="none" stroke="#20685b" stroke-width="2.1" stroke-linejoin="round"/>
+<polygon points="875,236 870.0,224.0 880.0,224.0" fill="#20685b"/>
+<rect x="30" y="236" width="270" height="115" rx="4" fill="#e8f2ec" stroke="#407665" stroke-width="1.7"/>
+<text x="165.0" y="275.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#223440">U2  ·  PIC18F57Q43</text>
+<text x="165.0" y="299.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">SW0 selects a mode</text>
+<text x="165.0" y="323.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">SW1 requests motion</text>
+<rect x="385" y="236" width="269" height="115" rx="4" fill="#e8f2ec" stroke="#407665" stroke-width="1.7"/>
+<text x="519.5" y="275.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#223440">U7  ·  enable gates</text>
+<text x="519.5" y="299.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">Both PWM paths</text>
+<text x="519.5" y="323.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">require RUN_OK</text>
+<rect x="740" y="236" width="267" height="115" rx="4" fill="#e8f2ec" stroke="#407665" stroke-width="1.7"/>
+<text x="873.5" y="275.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#223440">U3  ·  DRV8871</text>
+<text x="873.5" y="299.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">H-bridge outputs</text>
+<text x="873.5" y="323.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">J6 to one DC motor</text>
+<polyline points="300,291 385,291" fill="none" stroke="#20685b" stroke-width="2.1" stroke-linejoin="round"/>
+<polygon points="385,291 373.0,296.0 373.0,286.0" fill="#20685b"/>
+<text x="342" y="273" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#20685b">RC2/3</text>
+<polyline points="654,291 740,291" fill="none" stroke="#20685b" stroke-width="2.1" stroke-linejoin="round"/>
+<polygon points="740,291 728.0,296.0 728.0,286.0" fill="#20685b"/>
+<text x="710" y="273" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#20685b">IN1/2</text>
+<rect x="30" y="441" width="270" height="100" rx="4" fill="#eff4f8" stroke="#56738e" stroke-width="1.7"/>
+<text x="165.0" y="473.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#223440">J4  ·  UART1</text>
+<text x="165.0" y="497.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">RX 1, TX 2, GND 8</text>
+<text x="165.0" y="521.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">Status and stop</text>
+<polyline points="100,351 100,441" fill="none" stroke="#374e62" stroke-width="2.1" stroke-linejoin="round"/>
+<polygon points="100,441 95.0,429.0 105.0,429.0" fill="#374e62"/>
+<polygon points="100,351 105.0,363.0 95.0,363.0" fill="#374e62"/>
+<rect x="385" y="441" width="269" height="100" rx="4" fill="#fdf3e7" stroke="#a4652b" stroke-width="1.7"/>
+<text x="519.5" y="473.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#223440">U6  ·  arm latch</text>
+<text x="519.5" y="497.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">Clear overrides arm</text>
+<text x="519.5" y="521.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">D7 shows disarmed</text>
+<polyline points="520,441 520,351" fill="none" stroke="#924016" stroke-width="2.1" stroke-linejoin="round"/>
+<polygon points="520,351 525.0,363.0 515.0,363.0" fill="#924016"/>
+<text x="534" y="402" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#924016">RUN_OK</text>
+<polyline points="253,351 253,399 426,399 426,441" fill="none" stroke="#20685b" stroke-width="2.1" stroke-linejoin="round"/>
+<polygon points="426,441 421.0,429.0 431.0,429.0" fill="#20685b"/>
+<text x="328" y="390" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#20685b">RA1 arm</text>
+<rect x="740" y="441" width="267" height="100" rx="4" fill="#e8f2ec" stroke="#407665" stroke-width="1.7"/>
+<text x="873.5" y="473.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#223440">R3  ·  0.10 Ω</text>
+<text x="873.5" y="497.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">U4 gain ×21</text>
+<text x="873.5" y="521.0" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">R6 / C8 filter</text>
+<polyline points="873,351 873,441" fill="none" stroke="#20685b" stroke-width="2.1" stroke-linejoin="round"/>
+<polygon points="873,441 868.0,429.0 878.0,429.0" fill="#20685b"/>
+<text x="862" y="402" text-anchor="end" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#20685b">Return</text>
+<polyline points="740,496 672,496 672,195 198,195 198,236" fill="none" stroke="#20685b" stroke-width="2.1" stroke-linejoin="round"/>
+<polygon points="198,236 193.0,224.0 203.0,224.0" fill="#20685b"/>
+<text x="443" y="187" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#20685b">TP8  ·  filtered current signal to RA0</text>
+<rect x="740" y="620" width="267" height="103" rx="4" fill="#fdf3e7" stroke="#a4652b" stroke-width="1.7"/>
+<text x="873.5" y="653.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#223440">U5  ·  comparator</text>
+<text x="873.5" y="677.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">TP8 vs. TP9 reference</text>
+<text x="873.5" y="701.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">R7 43 kΩ, R8 10 kΩ</text>
+<polyline points="873,541 873,620" fill="none" stroke="#20685b" stroke-width="2.1" stroke-linejoin="round"/>
+<polygon points="873,620 868.0,608.0 878.0,608.0" fill="#20685b"/>
+<rect x="385" y="620" width="269" height="103" rx="4" fill="#fdf3e7" stroke="#a4652b" stroke-width="1.7"/>
+<text x="519.5" y="653.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#223440">FAULT_N  ·  TP10</text>
+<text x="519.5" y="677.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">Low clears U6</text>
+<text x="519.5" y="701.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">and reaches RD2</text>
+<polyline points="740,670 654,670" fill="none" stroke="#924016" stroke-width="2.1" stroke-linejoin="round"/>
+<polygon points="654,670 666.0,665.0 666.0,675.0" fill="#924016"/>
+<polyline points="520,620 520,541" fill="none" stroke="#924016" stroke-width="2.1" stroke-linejoin="round"/>
+<polygon points="520,541 525.0,553.0 515.0,553.0" fill="#924016"/>
+<text x="534" y="587" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" fill="#924016">Clear</text>
+<rect x="30" y="620" width="270" height="103" rx="4" fill="#fdf3e7" stroke="#a4652b" stroke-width="1.7"/>
+<text x="165.0" y="653.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" fill="#223440">Other fault sources</text>
+<text x="165.0" y="677.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">Q1 test, U8 supervisor</text>
+<text x="165.0" y="701.5" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" fill="#223440">J3.5 via JP4 (optional)</text>
+<polyline points="300,670 385,670" fill="none" stroke="#924016" stroke-width="2.1" stroke-linejoin="round"/>
+<polygon points="385,670 373.0,675.0 373.0,665.0" fill="#924016"/>
+<text x="30" y="752" text-anchor="start" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#3e535f">J4 carries serial data only. A shared stop would need a separate, verified connection.</text>
+</svg>

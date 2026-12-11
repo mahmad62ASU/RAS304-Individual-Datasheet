@@ -1,0 +1,44 @@
+﻿Part Name/Description,Unit Quantity,Unit Prototype Cost,Total Prototype Cost,Unit Production Cost,Total Production Cost,Manufacturer,Manufacturer Part #,Vendor Link,Datasheet Link,Supplier,Supplier Part #,# Ordered,Date Ordered,# Received,Surplus,Schematic Reference Designators,Design and assembly notes
+"470 µF, 35 V bipolar capacitor, radial",1,,,,,Nichicon,UVP1V471MHD,,,,,,,,,C1,Bipolar design part. Fitted rating and polarity type unconfirmed.
+"330 nF / 25 V ceramic capacitor, 0805",1,,,,,,,,,,,,,,,C2,Design value. Replacement value unconfirmed.
+"100 nF / 16 V ceramic capacitor, 0805",9,,,,,,,,,,,,,,,"C3, C5, C8, C9, C10, C11, C12, C13, C14",
+"10 µF / 25 V ceramic capacitor, 1210",1,,,,,TDK,C3225X7R1E106K250AC,,,,,,,,,C4,Design part. Replacement value unconfirmed.
+"100 nF / 50 V ceramic capacitor, 0805",1,,,,,,,,,,,,,,,C6,
+"100 µF, 35 V bipolar capacitor, radial",1,,,,,Nichicon,UVP1V101MPD,,,,,,,,,C7,Bipolar design part. Fitted rating and polarity type unconfirmed.
+"2.2 µF / 16 V ceramic capacitor, 0805",1,,,,,,,,,,,,,,,C15,Design value. Replacement value unconfirmed.
+Input Schottky diode,1,0.71,0.71,,,Taiwan Semiconductor,1N5822,https://www.digikey.com/en/products/detail/taiwan-semiconductor-corporation/1N5822/7366597,,DigiKey,,,,,,D1,"DigiKey request, 2026-11-24. Paid price unknown."
+"Transient suppressor, SMB",1,0.49,0.49,,,Littelfuse,SMBJ15A,https://www.digikey.com/en/products/detail/littelfuse-inc/SMBJ15A/285980,,DigiKey,,,,,,D2,"DigiKey request, 2026-11-24. Paid price unknown."
+Reset isolation diode,1,0.56,0.56,,,onsemi,1N5819RLG,https://www.digikey.com/en/products/detail/onsemi/1N5819RLG/918061,,DigiKey,,,,,,D3,"DigiKey request, 2026-11-24. Paid price unknown."
+"Amber input LED, 0805",1,,,,,,,,,,,,,,,D4,
+"Green 5 V LED, 0805",1,,,,,,,,,,,,,,,D5,
+"Red firmware LED, 0805",1,,,,,,,,,,,,,,,D6,Red on the prototype. The original export listed blue.
+"Red inhibit LED per schematic, 0805",1,,,,,,,,,,,,,,,D7,Red in the schematic. Appears blue in one photograph.
+1 A fast fuse with 5 × 20 mm holder,1,,,,,,,,,,,,,,,F1,
+250 mA fast fuse with 5 × 20 mm holder,1,,,,,,,,,,,,,,,F2,Design value. The 500 mA bring-up fuse exceeds the specified rating.
+Center-positive barrel jack,1,,,,,CUI Devices,PJ-102AH,,,,,,,,,J1,Design part. The PJ-102A quote is a different jack.
+"Spare GPIO header, 1 × 8, 2.54 mm",1,,,,,,,,,,,,,,,J2,
+"Keyed header, 2 × 4, 2.54 mm",2,0.254,0.508,,,Adam Tech,BHR-08-VUA,https://www.digikey.com/en/products/detail/adam-tech/BHR-08-VUA/9832409,,DigiKey,,,,,,"J3, J4","J3 auxiliary I/O and J4 team UART. Part number from footprint. DigiKey request, 2026-11-24. Paid price unknown."
+"Motor terminal, 2 poles, 5.08 mm",1,,,,,,,,,,,,,,,J6,Motor leads terminate here. The motor is external.
+"Jumper header, 1 × 2, 2.54 mm",7,,,,,,,,,,,,,,,"JP1, JP2, JP3, JP4, JP5, JP6, JP7",One header per site. Shunts depend on operating mode.
+"NPN fault output, TO-92",1,0.36,0.36,,,onsemi,KSP2222ABU,https://www.digikey.com/en/products/detail/onsemi/KSP2222ABU/1047387,,DigiKey,,,,,,Q1,"DigiKey request, 2026-11-24. Paid price unknown."
+"1 kΩ / 0.25 W resistor, 1206",5,,,,,,,,,,,,,,,"R1, R17, R19, R20, R21",
+"100 kΩ 1% / 0.25 W resistor, 1206",1,,,,,,,,,,,,,,,R2,
+"0.10 Ω shunt, 1%, 2 W, 2512",1,,,,,,,,,,,,,,,R3,
+"1 kΩ 1% / 0.25 W resistor, 1206",2,,,,,,,,,,,,,,,"R4, R6",
+"20 kΩ 1% / 0.25 W resistor, 1206",1,,,,,,,,,,,,,,,R5,
+"43 kΩ upper divider resistor, 1206",1,,,,,,,,,,,,,,,R7,43 kΩ fitted in place of 39 kΩ. Fitted tolerance unverified.
+"10 kΩ 1% / 0.25 W resistor, 1206",1,,,,,,,,,,,,,,,R8,
+"10 kΩ / 0.25 W resistor, 1206",7,,,,,,,,,,,,,,,"R9, R10, R11, R12, R13, R14, R16",
+"100 kΩ / 0.25 W resistor, 1206",3,,,,,,,,,,,,,,,"R15, R22, R23",
+"4.7 kΩ / 0.25 W resistor, 1206",1,,,,,,,,,,,,,,,R18,
+"10 kΩ resistor, 1206",3,,,,,,,,,,,,,,,"R24, R25, R26",
+"Momentary arm switch, 6 mm",1,0.35,0.35,,,Omron,B3F-1000,https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/B3F-1000/33150,,DigiKey,,,,,,SW1,"DigiKey request, 2026-11-24. Paid price unknown."
+"5 V linear regulator, TO-220",1,,,,,,LM7805T,,https://www.ti.com/lit/ds/symlink/lm7800.pdf,,,,,,,U1,LM7805 family reference. Exact regulator maker unconfirmed.
+PIC18F57Q43 Curiosity Nano,1,,,,,Microchip,DM164150,,https://ww1.microchip.com/downloads/en/DeviceDoc/40002186A.pdf,,,,,,,U2,Includes the Nano as a single module.
+Brushed DC motor H-bridge,1,3.38,3.38,,,Texas Instruments,DRV8871DDAR,https://www.digikey.com/en/products/detail/texas-instruments/DRV8871DDAR/5639726,https://www.ti.com/lit/ds/symlink/drv8871.pdf,DigiKey,,,,,,U3,"DigiKey request, 2026-11-24. Paid price unknown."
+Dual current-sense op amp,1,0.45,0.45,,,Microchip,MCP6002-I/P,https://www.digikey.com/en/products/detail/microchip-technology/MCP6002-I-P/500875,https://www.microchip.com/en-us/product/MCP6002,DigiKey,,,,,,U4,"DigiKey request, 2026-11-24. Paid price unknown."
+Dual comparator,1,0.53,0.53,,,Texas Instruments,LM393P,https://www.digikey.com/en/products/detail/texas-instruments/LM393P/277045,https://www.ti.com/lit/ds/symlink/lm393.pdf,DigiKey,,,,,,U5,"DigiKey request, 2026-11-24. Paid price unknown."
+D flip-flop for the run latch,1,0.41,0.41,,,Nexperia,"74LVC1G74DP,125",https://www.digikey.com/en/products/detail/nexperia-usa-inc/74LVC1G74DP-125/2753813,https://assets.nexperia.com/documents/data-sheet/74LVC1G74.pdf,DigiKey,,,,,,U6,"DigiKey request, 2026-11-24. Paid price unknown."
+Dual AND gate for the drive inputs,1,0.36,0.36,,,Nexperia,"74LVC2G08DP,125",https://www.digikey.com/en/products/detail/nexperia-usa-inc/74LVC2G08DP-125/1231575,https://assets.nexperia.com/documents/data-sheet/74LVC2G08.pdf,DigiKey,,,,,,U7,"DigiKey request, 2026-11-24. Paid price unknown."
+"Voltage supervisor, TO-92",1,0.42,0.42,,,Microchip,MCP100-450DI/TO,https://www.digikey.com/en/products/detail/microchip-technology/MCP100-450DI-TO/275215,https://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf,DigiKey,,,,,,U8,"DigiKey request, 2026-11-24. Paid price unknown."
+Plated test pads on the PCB,12,,,,,,,,,,,,,,,"TP1, TP2, TP3, TP4, TP5, TP6, TP7, TP8, TP9, TP10, TP11, TP12",Fabricated with the PCB. Excluded from component quantity.

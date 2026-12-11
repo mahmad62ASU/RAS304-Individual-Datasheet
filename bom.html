@@ -1,91 +1,61 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bill of materials · Pitch-axis motor control · Muhammad Ayaan Ahmad</title><meta name="description" content="Pitch-axis motor controller schematic and PCB for RAS 304, Team 103. KiCad drawings, parts, and verification."><meta name="theme-color" content="#172b30"><link rel="icon" href="pitch-mark.svg" type="image/svg+xml"><link rel="stylesheet" href="pitch-design.css"><script defer src="pitch.js"></script></head><body id="top"><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><a class="brand" href="index.html"><img src="pitch-mark.svg" alt="" width="36" height="36"><span>AYAAN AHMAD<small>RAS 304 / PITCH AXIS</small></span></a><div class="top-links"><a href="https://ras304-f26-103.github.io/" target="_blank" rel="noopener">Team 103 ↗</a> <button id="search-open" type="button">Search</button></div></header><div class="site-layout"><aside class="sidebar"><div><p class="sidebar-label">INDIVIDUAL DATASHEET</p><nav aria-label="Design sections"><a href="index.html" class="nav-link">Overview</a><a href="block-diagram.html" class="nav-link">Block diagram</a><a href="components.html" class="nav-link">Component selection</a><a href="bom.html" class="nav-link active" aria-current="page">Bill of materials</a><a href="schematic.html" class="nav-link">Schematic</a><a href="power-budget.html" class="nav-link">Power budget</a><a href="review.html" class="nav-link">Bench review</a><a href="pcb.html" class="nav-link">PCB design</a><a href="microcontroller-code.html" class="nav-link">Microcontroller Code</a></nav></div><div class="sidebar-bottom"><span class="tag"><i></i> TEAM 103 / PITCH AXIS</span><p>Arizona State University<br>Fall 2026 · Team 103</p><a href="https://github.com/mahmad62asu/RAS304-Individual-Datasheet" target="_blank" rel="noopener">View repository ↗</a></div></aside><main id="main">
-<header class="page-heading"><p class="eyebrow">Team 103 · Individual datasheet</p><h1>Bill of materials</h1><p class="intro">Revision 1.2 design values for the pitch-axis board. The as-built notes identify known differences on the prototype.</p></header><section><h2>As-built notes</h2>
-<p>R7 uses 43 kΩ in place of 39 kΩ. F2 was populated with 500 mA during bring-up. The design calls for a 250 mA fast fuse at F2 and a 1 A fast fuse at F1. D6 is red on the assembled board.</p><p><a href="Bill-of-Materials.csv">Download the original KiCad BOM (CSV)</a></p></section>
-<section><h2>Design parts</h2>
-<div class="table-wrap"><table><thead><tr><th scope="col">Reference</th><th scope="col">Design value</th><th scope="col">Purpose</th></tr></thead><tbody>
-<tr><td>C1</td><td>470uF / 35V NP</td><td>Bulk capacitance on the protected DC input; specified bipolar part has no polarity.</td></tr>
-<tr><td>C2</td><td>330nF / 25V</td><td>Local input bypass for the 5 V regulator.</td></tr>
-<tr><td>C3</td><td>100nF / 16V</td><td>High-frequency output bypass for the 5 V regulator.</td></tr>
-<tr><td>C4</td><td>10uF / 25V</td><td>5 V output bulk capacitance; non-polar ceramic.</td></tr>
-<tr><td>C5</td><td>100nF / 16V</td><td>Local bypass on the Nano VTG supply.</td></tr>
-<tr><td>C6</td><td>100nF / 50V</td><td>High-frequency bypass between motor supply and driver power ground.</td></tr>
-<tr><td>C7</td><td>100uF / 35V NP</td><td>Motor-driver bulk capacitance; specified bipolar part has no polarity.</td></tr>
-<tr><td>C8</td><td>100nF / 16V</td><td>Low-pass filter with R6 on the current ADC input.</td></tr>
-<tr><td>C9</td><td>100nF / 16V</td><td>Filters the overcurrent reference voltage.</td></tr>
-<tr><td>C10</td><td>100nF / 16V</td><td>Local MCP6002 supply bypass.</td></tr>
-<tr><td>C11</td><td>100nF / 16V</td><td>Local LM393 supply bypass.</td></tr>
-<tr><td>C12</td><td>100nF / 16V</td><td>Local latch supply bypass.</td></tr>
-<tr><td>C13</td><td>100nF / 16V</td><td>Local AND-gate supply bypass.</td></tr>
-<tr><td>C14</td><td>100nF / 16V</td><td>Local reset-supervisor supply bypass.</td></tr>
-<tr><td>C15</td><td>2.2uF / 16V</td><td>Filters switch bounce with the button resistor network.</td></tr>
-<tr><td>D1</td><td>1N5822</td><td>Series reverse-polarity protection on the DC input.</td></tr>
-<tr><td>D2</td><td>SMBJ15A</td><td>Transient suppression on the protected DC input.</td></tr>
-<tr><td>D3</td><td>1N5819RLG</td><td>Allows the power-on-reset output to pull the fault line low.</td></tr>
-<tr><td>D4</td><td>Amber</td><td>Protected input-power indicator.</td></tr>
-<tr><td>D5</td><td>Green</td><td>5 V power indicator.</td></tr>
-<tr><td>D6</td><td>Blue</td><td>Firmware heartbeat indicator.</td></tr>
-<tr><td>D7</td><td>Red</td><td>Not-armed indicator.</td></tr>
-<tr><td>F1</td><td>1A fast</td><td>Main input fuse; retain the specified 1 A fast fuse.</td></tr>
-<tr><td>F2</td><td>250mA fast</td><td>Separate 250 mA fuse for the regulator/control branch.</td></tr>
-<tr><td>J1</td><td>PJ-102AH / center +</td><td>Center-positive DC power input.</td></tr>
-<tr><td>J2</td><td>SPARE GPIO</td><td>Access to spare microcontroller pins, 5 V and ground.</td></tr>
-<tr><td>J3</td><td>AUX I/O</td><td>Auxiliary control and pass-through signals; verify the harness before use.</td></tr>
-<tr><td>J4</td><td>UART TO MAIN</td><td>One keyed ribbon connector for both UART directions and ground.</td></tr>
-<tr><td>J6</td><td>MOTOR</td><td>Two-wire motor connection.</td></tr>
-<tr><td>JP1</td><td>POWER / fitted</td><td>Connects external regulated 5 V to Nano VTG; removable for power isolation.</td></tr>
-<tr><td>JP2</td><td>DIR / fitted</td><td>Removable direction-command connection.</td></tr>
-<tr><td>JP3</td><td>PWM / fitted</td><td>Removable PWM-command connection.</td></tr>
-<tr><td>JP4</td><td>FAULT / fitted</td><td>Removable shared-fault connection.</td></tr>
-<tr><td>JP5</td><td>MOTOR ISOLATE</td><td>Disconnects motor power for testing.</td></tr>
-<tr><td>JP6</td><td>ONE BUS PULLUP</td><td>Enables the fault pull-up; only one pull-up is intended on a shared fault bus.</td></tr>
-<tr><td>JP7</td><td>VOFF / fitted</td><td>Connects VOFF to ground to disable the Nano onboard regulator when using external VTG power.</td></tr>
-<tr><td>Q1</td><td>KSP2222ABU</td><td>Open-collector software-fault output controlled by the PIC.</td></tr>
-<tr><td>R1</td><td>1k</td><td>5 V regulator preload/bleeder.</td></tr>
-<tr><td>R2</td><td>100k</td><td>Sets the DRV8871 current-regulation limit.</td></tr>
-<tr><td>R3</td><td>0.10R / 2W</td><td>0.10 ohm current-sense shunt in the driver return path.</td></tr>
-<tr><td>R4</td><td>1k</td><td>Current-amplifier gain resistor to ground.</td></tr>
-<tr><td>R5</td><td>20k</td><td>Current-amplifier feedback resistor; gain is 1 + 20k/1k = 21.</td></tr>
-<tr><td>R6</td><td>1k</td><td>Current ADC input filter resistor with C8.</td></tr>
-<tr><td>R7</td><td>39k</td><td>Upper resistor of the overcurrent-reference divider.</td></tr>
-<tr><td>R8</td><td>10k</td><td>Lower resistor of the overcurrent-reference divider.</td></tr>
-<tr><td>R9</td><td>10k</td><td>Pull-down keeps forward PWM low during reset.</td></tr>
-<tr><td>R10</td><td>10k</td><td>Pull-down keeps reverse PWM low during reset.</td></tr>
-<tr><td>R11</td><td>10k</td><td>Pull-down keeps the latch clock low during reset.</td></tr>
-<tr><td>R12</td><td>10k</td><td>Pull-up for the latch D and inactive preset inputs.</td></tr>
-<tr><td>R13</td><td>10k</td><td>Fault-line pull-up, enabled through JP6.</td></tr>
-<tr><td>R14</td><td>10k</td><td>Limits Q1 base current.</td></tr>
-<tr><td>R15</td><td>100k</td><td>Q1 base pull-down to keep the transistor off by default.</td></tr>
-<tr><td>R16</td><td>10k</td><td>Debug-button pull-up; holds BUTTON_N high when released.</td></tr>
-<tr><td>R17</td><td>1k</td><td>Limits button/capacitor discharge current.</td></tr>
-<tr><td>R18</td><td>4.7k</td><td>Limits amber input-power LED current.</td></tr>
-<tr><td>R19</td><td>1k</td><td>Limits green 5 V LED current.</td></tr>
-<tr><td>R20</td><td>1k</td><td>Limits blue heartbeat LED current.</td></tr>
-<tr><td>R21</td><td>1k</td><td>Limits red not-armed LED current.</td></tr>
-<tr><td>R22</td><td>100k</td><td>Direction-command pull-down.</td></tr>
-<tr><td>R23</td><td>100k</td><td>PWM-command pull-down.</td></tr>
-<tr><td>R24</td><td>10k</td><td>Biases the spare op-amp input from VTRIP.</td></tr>
-<tr><td>R25</td><td>10k</td><td>Biases the spare comparator positive input to ground.</td></tr>
-<tr><td>R26</td><td>10k</td><td>Biases the spare comparator negative input from VTRIP.</td></tr>
-<tr><td>SW1</td><td>B3F-1000</td><td>Momentary debug/arm-request button.</td></tr>
-<tr><td>TP1</td><td>+VDC</td><td>Probe access to +VDC.</td></tr>
-<tr><td>TP2</td><td>+5V</td><td>Probe access to +5V.</td></tr>
-<tr><td>TP3</td><td>GND</td><td>Probe access to GND.</td></tr>
-<tr><td>TP4</td><td>ROLL_DIR_PASS</td><td>Probe access to ROLL_DIR_PASS.</td></tr>
-<tr><td>TP5</td><td>ROLL_PWM_PASS</td><td>Probe access to ROLL_PWM_PASS.</td></tr>
-<tr><td>TP6</td><td>ROLL_ANALOG_PASS</td><td>Probe access to ROLL_ANALOG_PASS.</td></tr>
-<tr><td>TP7</td><td>LOAD_ANALOG_PASS</td><td>Probe access to LOAD_ANALOG_PASS.</td></tr>
-<tr><td>TP8</td><td>CURRENT_ADC</td><td>Probe access to CURRENT_ADC.</td></tr>
-<tr><td>TP9</td><td>VTRIP</td><td>Probe access to VTRIP.</td></tr>
-<tr><td>TP10</td><td>FAULT_N</td><td>Probe access to FAULT_N.</td></tr>
-<tr><td>TP11</td><td>RUN_OK</td><td>Probe access to RUN_OK.</td></tr>
-<tr><td>TP12</td><td>GND</td><td>Probe access to GND.</td></tr>
-<tr><td>U1</td><td>LM7805T</td><td>Regulates the protected input to 5 V.</td></tr>
-<tr><td>U2</td><td>PIC18F57Q43 Nano</td><td>Main controller: PIC18F57Q43 Curiosity Nano.</td></tr>
-<tr><td>U3</td><td>DRV8871DDAR</td><td>Brushed DC motor H-bridge driver.</td></tr>
-<tr><td>U4</td><td>MCP6002-I/P</td><td>Amplifies the shunt voltage for current measurement.</td></tr>
-<tr><td>U5</td><td>LM393P</td><td>Compares current feedback with the overcurrent threshold.</td></tr>
-<tr><td>U6</td><td>74LVC1G74DP,125</td><td>Latches the armed state and clears it asynchronously on a fault.</td></tr>
-<tr><td>U7</td><td>74LVC2G08DP,125</td><td>Gates both motor PWM inputs with RUN_OK.</td></tr>
-<tr><td>U8</td><td>MCP100-450DI/TO</td><td>Holds the hardware fault active while the 5 V supply is below its reset threshold.</td></tr>
-</tbody></table></div></section>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bill of materials · Tool motor control · Muhammad Ayaan Ahmad</title><meta name="description" content="Team 103 motor controller for RAS 304. Tool motor drive, current sensing, schematics and bench tests."><meta name="theme-color" content="#172b30"><link rel="icon" href="pitch-mark.svg" type="image/svg+xml"><link rel="stylesheet" href="pitch-design.css"><script defer src="pitch.js"></script></head><body id="top"><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><a class="brand" href="index.html"><img src="pitch-mark.svg" alt="" width="36" height="36"><span>AYAAN AHMAD<small>RAS 304 / MOTOR CONTROL</small></span></a><div class="top-links"><a href="https://ras304-f26-103.github.io/" target="_blank" rel="noopener">Team 103 ↗</a> <button id="search-open" type="button">Search</button></div></header><div class="site-layout"><aside class="sidebar"><div><p class="sidebar-label">INDIVIDUAL DATASHEET</p><nav aria-label="Design sections"><a href="index.html" class="nav-link">Overview</a><a href="block-diagram.html" class="nav-link">Block diagram</a><a href="components.html" class="nav-link">Component selection</a><a href="bom.html" class="nav-link active" aria-current="page">Bill of materials</a><a href="schematic.html" class="nav-link">Schematic</a><a href="power-budget.html" class="nav-link">Power budget</a><a href="review.html" class="nav-link">Bench review</a><a href="pcb.html" class="nav-link">PCB design</a><a href="microcontroller-code.html" class="nav-link">Microcontroller Code</a><a href="hardware-v2.html" class="nav-link">Hardware V2.0</a><a href="resources.html" class="nav-link">Resources</a></nav></div><div class="sidebar-bottom"><span class="tag"><i></i> TEAM 103 / TOOL MOTOR</span><p>Arizona State University<br>Fall 2026 · Team 103</p><a href="https://github.com/mahmad62asu/RAS304-Individual-Datasheet" target="_blank" rel="noopener">View repository ↗</a></div></aside><main id="main">
+<header class="page-heading"><p class="eyebrow">Team 103 · Individual datasheet</p><h1>Bill of materials</h1><p class="intro">Revision 1.2 design values for the pitch-axis board. The as-built notes identify known differences on the prototype.</p></header><section><h2>Parts for one board</h2>
+<p>The board has 72 component positions and 12 test pads. Each fuse and holder counts as one assembly. Each jumper position counts as one header. The motor, wall adapter and team cables are external.</p>
+<p><a href="Final-BOM.xlsx">Download the course BOM workbook</a> · <a href="Final-BOM.csv">Download the final CSV</a> · <a href="Bill-of-Materials.csv">Original KiCad export</a></p></section>
+<section><h2>Changes from the original parts list</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Reference</th><th scope="col">Design and prototype</th></tr></thead><tbody>
+<tr><td>R7</td><td>The fitted 43 kΩ resistor replaces 39 kΩ. This lowers the calculated trip from 0.486 A to 0.449 A. <a href="power-budget.html">See the divider calculation.</a></td></tr>
+<tr><td>F1 and F2</td><td>The design specifies 1 A fast at F1 and 250 mA fast at F2. The 500 mA fuse used at F2 during bring-up exceeds the design rating.</td></tr>
+<tr><td>D6 and D7</td><td>D6 is red on the assembled board. The schematic lists D7 as red, but it appears blue in a powered photograph. Its fitted color remains unconfirmed.</td></tr>
+<tr><td>C1, C2, C4, C7, C15</td><td>The table gives design specifications. The exact fitted replacements are unverified, including the voltage ratings and polarity type of C1 and C7.</td></tr>
+</tbody></table></div>
+</section>
+<section><h2>Component quantities and prices</h2>
+<p>The November 24, 2026 DigiKey request lists unit prices for 13 of the 72 positions. Multiplying those prices by the quantities below gives a partial subtotal of $8.53 for one board, before tax or shipping. A dash means the information is unavailable. The actual amount paid, production prices and order receipts are unknown.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Reference</th><th scope="col">Qty</th><th scope="col">Description</th><th scope="col">Design part</th><th scope="col">Unit (USD)</th><th scope="col">Line (USD)</th></tr></thead><tbody>
+<tr><td>C1</td><td>1</td><td>470 µF, 35 V bipolar capacitor, radial</td><td>UVP1V471MHD</td><td>—</td><td>—</td></tr>
+<tr><td>C2</td><td>1</td><td>330 nF / 25 V ceramic capacitor, 0805</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>C3, C5, C8, C9, C10, C11, C12, C13, C14</td><td>9</td><td>100 nF / 16 V ceramic capacitor, 0805</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>C4</td><td>1</td><td>10 µF / 25 V ceramic capacitor, 1210</td><td>C3225X7R1E106K250AC</td><td>—</td><td>—</td></tr>
+<tr><td>C6</td><td>1</td><td>100 nF / 50 V ceramic capacitor, 0805</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>C7</td><td>1</td><td>100 µF, 35 V bipolar capacitor, radial</td><td>UVP1V101MPD</td><td>—</td><td>—</td></tr>
+<tr><td>C15</td><td>1</td><td>2.2 µF / 16 V ceramic capacitor, 0805</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>D1</td><td>1</td><td>Input Schottky diode</td><td><a href="https://www.digikey.com/en/products/detail/taiwan-semiconductor-corporation/1N5822/7366597">1N5822</a></td><td>$0.71</td><td>$0.71</td></tr>
+<tr><td>D2</td><td>1</td><td>Transient suppressor, SMB</td><td><a href="https://www.digikey.com/en/products/detail/littelfuse-inc/SMBJ15A/285980">SMBJ15A</a></td><td>$0.49</td><td>$0.49</td></tr>
+<tr><td>D3</td><td>1</td><td>Reset isolation diode</td><td><a href="https://www.digikey.com/en/products/detail/onsemi/1N5819RLG/918061">1N5819RLG</a></td><td>$0.56</td><td>$0.56</td></tr>
+<tr><td>D4</td><td>1</td><td>Amber input LED, 0805</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>D5</td><td>1</td><td>Green 5 V LED, 0805</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>D6</td><td>1</td><td>Red firmware LED, 0805</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>D7</td><td>1</td><td>Red inhibit LED per schematic, 0805</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>F1</td><td>1</td><td>1 A fast fuse with 5 × 20 mm holder</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>F2</td><td>1</td><td>250 mA fast fuse with 5 × 20 mm holder</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>J1</td><td>1</td><td>Center-positive barrel jack</td><td>PJ-102AH</td><td>—</td><td>—</td></tr>
+<tr><td>J2</td><td>1</td><td>Spare GPIO header, 1 × 8, 2.54 mm</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>J3, J4</td><td>2</td><td>Keyed header, 2 × 4, 2.54 mm</td><td><a href="https://www.digikey.com/en/products/detail/adam-tech/BHR-08-VUA/9832409">BHR-08-VUA</a></td><td>$0.254</td><td>$0.508</td></tr>
+<tr><td>J6</td><td>1</td><td>Motor terminal, 2 poles, 5.08 mm</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>JP1, JP2, JP3, JP4, JP5, JP6, JP7</td><td>7</td><td>Jumper header, 1 × 2, 2.54 mm</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Q1</td><td>1</td><td>NPN fault output, TO-92</td><td><a href="https://www.digikey.com/en/products/detail/onsemi/KSP2222ABU/1047387">KSP2222ABU</a></td><td>$0.36</td><td>$0.36</td></tr>
+<tr><td>R1, R17, R19, R20, R21</td><td>5</td><td>1 kΩ / 0.25 W resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>R2</td><td>1</td><td>100 kΩ 1% / 0.25 W resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>R3</td><td>1</td><td>0.10 Ω shunt, 1%, 2 W, 2512</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>R4, R6</td><td>2</td><td>1 kΩ 1% / 0.25 W resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>R5</td><td>1</td><td>20 kΩ 1% / 0.25 W resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>R7</td><td>1</td><td>43 kΩ upper divider resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>R8</td><td>1</td><td>10 kΩ 1% / 0.25 W resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>R9, R10, R11, R12, R13, R14, R16</td><td>7</td><td>10 kΩ / 0.25 W resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>R15, R22, R23</td><td>3</td><td>100 kΩ / 0.25 W resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>R18</td><td>1</td><td>4.7 kΩ / 0.25 W resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>R24, R25, R26</td><td>3</td><td>10 kΩ resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>SW1</td><td>1</td><td>Momentary arm switch, 6 mm</td><td><a href="https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/B3F-1000/33150">B3F-1000</a></td><td>$0.35</td><td>$0.35</td></tr>
+<tr><td>U1</td><td>1</td><td>5 V linear regulator, TO-220</td><td>LM7805T · <a href="https://www.ti.com/lit/ds/symlink/lm7800.pdf">Specs</a></td><td>—</td><td>—</td></tr>
+<tr><td>U2</td><td>1</td><td>PIC18F57Q43 Curiosity Nano</td><td>DM164150 · <a href="https://ww1.microchip.com/downloads/en/DeviceDoc/40002186A.pdf">Specs</a></td><td>—</td><td>—</td></tr>
+<tr><td>U3</td><td>1</td><td>Brushed DC motor H-bridge</td><td><a href="https://www.digikey.com/en/products/detail/texas-instruments/DRV8871DDAR/5639726">DRV8871DDAR</a> · <a href="https://www.ti.com/lit/ds/symlink/drv8871.pdf">Specs</a></td><td>$3.38</td><td>$3.38</td></tr>
+<tr><td>U4</td><td>1</td><td>Dual current-sense op amp</td><td><a href="https://www.digikey.com/en/products/detail/microchip-technology/MCP6002-I-P/500875">MCP6002-I/P</a> · <a href="https://www.microchip.com/en-us/product/MCP6002">Specs</a></td><td>$0.45</td><td>$0.45</td></tr>
+<tr><td>U5</td><td>1</td><td>Dual comparator</td><td><a href="https://www.digikey.com/en/products/detail/texas-instruments/LM393P/277045">LM393P</a> · <a href="https://www.ti.com/lit/ds/symlink/lm393.pdf">Specs</a></td><td>$0.53</td><td>$0.53</td></tr>
+<tr><td>U6</td><td>1</td><td>D flip-flop for the run latch</td><td><a href="https://www.digikey.com/en/products/detail/nexperia-usa-inc/74LVC1G74DP-125/2753813">74LVC1G74DP,125</a> · <a href="https://assets.nexperia.com/documents/data-sheet/74LVC1G74.pdf">Specs</a></td><td>$0.41</td><td>$0.41</td></tr>
+<tr><td>U7</td><td>1</td><td>Dual AND gate for the drive inputs</td><td><a href="https://www.digikey.com/en/products/detail/nexperia-usa-inc/74LVC2G08DP-125/1231575">74LVC2G08DP,125</a> · <a href="https://assets.nexperia.com/documents/data-sheet/74LVC2G08.pdf">Specs</a></td><td>$0.36</td><td>$0.36</td></tr>
+<tr><td>U8</td><td>1</td><td>Voltage supervisor, TO-92</td><td><a href="https://www.digikey.com/en/products/detail/microchip-technology/MCP100-450DI-TO/275215">MCP100-450DI/TO</a> · <a href="https://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf">Specs</a></td><td>$0.42</td><td>$0.42</td></tr>
+</tbody></table></div>
+
+<p>TP1 through TP12 are plated holes. Their locations and signal names appear in the <a href="Pitch-Axis-Schematic.pdf">schematic</a>. They require no separate parts.</p></section>
 <footer><span>Muhammad Ayaan Ahmad · RAS 304 · Team 103</span><a href="#top">Back to top</a></footer></main></div><dialog id="search-dialog" aria-labelledby="search-label"><label id="search-label" for="query">Search this datasheet</label><input id="query" type="search"><button id="search-close" type="button">Close</button><ul id="matches"></ul></dialog></body></html>

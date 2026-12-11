@@ -8,7 +8,9 @@ const sections = [
   ['Power budget', 'power-budget.html', 'Motor supply, logic supply, current sense gain and trip threshold'],
   ['Bench review', 'review.html', 'Motor test, LEDs, jumper settings, source code and HEX'],
   ['Microcontroller Code', 'microcontroller-code.html', 'Individual hardware verification, bidirectional motor, buttons, PIC firmware ZIP and live checkoff'],
-  ['PCB design', 'pcb.html', 'Board layout, layers, DRC, KiCad and fabrication files']
+  ['PCB design', 'pcb.html', 'Board photographs, layout, layers, DRC, KiCad and fabrication files'],
+  ['Hardware V2.0', 'hardware-v2.html', 'Next revision, current trip, measurement and shared stop'],
+  ['Resources', 'resources.html', 'Final MPLAB X project ZIP, SOLO100, schematic, Gerbers, drawings, power budget and BOM']
 ];
 const dialog = document.querySelector('#search-dialog');
 const query = document.querySelector('#query');
