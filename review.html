@@ -9,7 +9,7 @@
 <section><h2>Standalone setup</h2>
 <p>Disconnect barrel power and USB before moving caps. Leave J3 and J4 unplugged for the solo test.</p><div class="table-wrap"><table><thead><tr><th scope="col">Test</th><th scope="col">Power</th><th scope="col">Caps fitted</th><th scope="col">Observation</th></tr></thead><tbody>
 <tr><td>Program</td><td>USB only</td><td>JP6 only</td><td>Seven startup flashes identify the hold-to-run firmware family.</td></tr>
-<tr><td>Fault-line test</td><td>Barrel only</td><td>JP1, JP6, JP7</td><td>Hold SW0 for about 1.2 s. D7 goes off as the latch arms, then on when it disarms. D6 flashes rapidly after the PIC records the injected fault. Power-cycle to reset.</td></tr>
+<tr><td>Fault-line test</td><td>Barrel only</td><td>JP1, JP6, JP7</td><td>Hold SW0 for about 1.2 s. D7 goes off as the latch arms, then on when it disarms. When D6 flashes rapidly, a steady LED0 means the test passed. If LED0 stays dark, the firmware locked the drive. Check the fault line before resetting power.</td></tr>
 <tr><td>Motor test</td><td>Barrel only</td><td>JP1, JP5, JP6, JP7</td><td>SW0 selects mode while idle. Hold SW1 to drive, then release to stop. Let the shaft stop before reversing.</td></tr>
 </tbody></table></div></section>
 <section><h2>Current firmware</h2><p><a href="microcontroller-code.html">Microcontroller Code and the hardware verification ZIP</a></p>

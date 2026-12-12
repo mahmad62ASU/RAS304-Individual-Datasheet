@@ -21,7 +21,7 @@
 <p>C2 bypasses the regulator input. C4 keeps the specified capacitance in a smaller package, so both ends must reach the 1210 pads. C15 filters the switch input. With the 10 kΩ pull-up at R16, the smaller C15 reduces the nominal release time constant from 22 ms to 10 ms.</p>
 <p>C1 and C7 are polarized bench selections with lower voltage ratings than the original parts. C1 shares the input rail with D2. The <a href="https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e#page=2">Littelfuse SMBJ15A datasheet (page 2)</a> lists a minimum breakdown voltage of 16.7 V. D2 therefore cannot guarantee that the input stays below C1’s 16 V rating. The peak voltages at C1 and C7 during motor operation have not been measured. The parts list below keeps the original 35 V specifications.</p></section>
 <section><h2>Component quantities and prices</h2>
-<p>The November 24, 2026 DigiKey request lists unit prices for 13 of the 72 positions. Multiplying those prices by the quantities below gives a partial subtotal of $8.53 for one board, before tax or shipping. A dash means the information is unavailable. The actual amount paid, production prices and order receipts are unknown.</p>
+<p>The November 24, 2026 DigiKey request estimated $49.31 for 17 line items, including spares, cable sockets and parts for an earlier design. The request covers 15 of the 72 positions on one motor board, including the R3 shunt and J6 motor terminal. Those parts total <strong>$9.50</strong> before tax and shipping. A dash means no price was available for that item. The subtotal excludes unpriced parts, including components supplied by the lab.</p>
 <div class="table-wrap"><table><thead><tr><th scope="col">Reference</th><th scope="col">Qty</th><th scope="col">Description</th><th scope="col">Design part</th><th scope="col">Unit (USD)</th><th scope="col">Line (USD)</th></tr></thead><tbody>
 <tr><td>C1</td><td>1</td><td>470 µF, 35 V bipolar capacitor, radial</td><td>UVP1V471MHD</td><td>—</td><td>—</td></tr>
 <tr><td>C2</td><td>1</td><td>330 nF / 25 V ceramic capacitor, 0805</td><td>—</td><td>—</td><td>—</td></tr>
@@ -42,12 +42,12 @@
 <tr><td>J1</td><td>1</td><td>Center-positive barrel jack</td><td>PJ-102AH</td><td>—</td><td>—</td></tr>
 <tr><td>J2</td><td>1</td><td>Spare GPIO header, 1 × 8, 2.54 mm</td><td>—</td><td>—</td><td>—</td></tr>
 <tr><td>J3, J4</td><td>2</td><td>Keyed header, 2 × 4, 2.54 mm</td><td><a href="https://www.digikey.com/en/products/detail/adam-tech/BHR-08-VUA/9832409">BHR-08-VUA</a></td><td>$0.254</td><td>$0.508</td></tr>
-<tr><td>J6</td><td>1</td><td>Motor terminal, 2 poles, 5.08 mm</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>J6</td><td>1</td><td>Motor terminal, 2 poles, 5.08 mm</td><td><a href="https://www.digikey.com/en/products/detail/on-shore-technology-inc/OSTTC022162/614558">OSTTC022162</a></td><td>$0.432</td><td>$0.432</td></tr>
 <tr><td>JP1, JP2, JP3, JP4, JP5, JP6, JP7</td><td>7</td><td>Jumper header, 1 × 2, 2.54 mm</td><td>—</td><td>—</td><td>—</td></tr>
 <tr><td>Q1</td><td>1</td><td>NPN fault output, TO-92</td><td><a href="https://www.digikey.com/en/products/detail/onsemi/KSP2222ABU/1047387">KSP2222ABU</a></td><td>$0.36</td><td>$0.36</td></tr>
 <tr><td>R1, R17, R19, R20, R21</td><td>5</td><td>1 kΩ / 0.25 W resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>
 <tr><td>R2</td><td>1</td><td>100 kΩ 1% / 0.25 W resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>
-<tr><td>R3</td><td>1</td><td>0.10 Ω shunt, 1%, 2 W, 2512</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>R3</td><td>1</td><td>0.10 Ω shunt, 1%, 2 W, 2512</td><td><a href="https://www.digikey.com/en/products/detail/yageo/PE2512FKE7W0R1Z/17019696">PE2512FKE7W0R1Z</a></td><td>$0.54</td><td>$0.54</td></tr>
 <tr><td>R4, R6</td><td>2</td><td>1 kΩ 1% / 0.25 W resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>
 <tr><td>R5</td><td>1</td><td>20 kΩ 1% / 0.25 W resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>
 <tr><td>R7</td><td>1</td><td>43 kΩ upper divider resistor, 1206</td><td>—</td><td>—</td><td>—</td></tr>

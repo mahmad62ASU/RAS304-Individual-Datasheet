@@ -18,12 +18,12 @@ Reset isolation diode,1,0.56,0.56,,,onsemi,1N5819RLG,https://www.digikey.com/en/
 Center-positive barrel jack,1,,,,,CUI Devices,PJ-102AH,,,,,,,,,J1,Design part. The PJ-102A quote is a different jack.
 "Spare GPIO header, 1 × 8, 2.54 mm",1,,,,,,,,,,,,,,,J2,
 "Keyed header, 2 × 4, 2.54 mm",2,0.254,0.508,,,Adam Tech,BHR-08-VUA,https://www.digikey.com/en/products/detail/adam-tech/BHR-08-VUA/9832409,,DigiKey,,,,,,"J3, J4","J3 auxiliary I/O and J4 team UART. Part number from footprint. DigiKey request, 2026-11-24. Paid price unknown."
-"Motor terminal, 2 poles, 5.08 mm",1,,,,,,,,,,,,,,,J6,Motor leads terminate here. The motor is external.
+"Motor terminal, 2 poles, 5.08 mm",1,0.432,0.432,,,On Shore Technology Inc.,OSTTC022162,https://www.digikey.com/en/products/detail/on-shore-technology-inc/OSTTC022162/614558,,DigiKey,,,,,,J6,"Motor terminal. The motor is external. Quote match, Nov 24 DigiKey request. Exact installed part and paid price unconfirmed."
 "Jumper header, 1 × 2, 2.54 mm",7,,,,,,,,,,,,,,,"JP1, JP2, JP3, JP4, JP5, JP6, JP7",One header per site. Shunts depend on operating mode.
 "NPN fault output, TO-92",1,0.36,0.36,,,onsemi,KSP2222ABU,https://www.digikey.com/en/products/detail/onsemi/KSP2222ABU/1047387,,DigiKey,,,,,,Q1,"DigiKey request, 2026-11-24. Paid price unknown."
 "1 kΩ / 0.25 W resistor, 1206",5,,,,,,,,,,,,,,,"R1, R17, R19, R20, R21",
 "100 kΩ 1% / 0.25 W resistor, 1206",1,,,,,,,,,,,,,,,R2,
-"0.10 Ω shunt, 1%, 2 W, 2512",1,,,,,,,,,,,,,,,R3,
+"0.10 Ω shunt, 1%, 2 W, 2512",1,0.54,0.54,,,YAGEO,PE2512FKE7W0R1Z,https://www.digikey.com/en/products/detail/yageo/PE2512FKE7W0R1Z/17019696,,DigiKey,,,,,,R3,"Current sense shunt. Quote match, Nov 24 DigiKey request. Exact installed part and paid price unconfirmed."
 "1 kΩ 1% / 0.25 W resistor, 1206",2,,,,,,,,,,,,,,,"R4, R6",
 "20 kΩ 1% / 0.25 W resistor, 1206",1,,,,,,,,,,,,,,,R5,
 "43 kΩ upper divider resistor, 1206",1,,,,,,,,,,,,,,,R7,43 kΩ fitted in place of 39 kΩ. Fitted tolerance unverified.
