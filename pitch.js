@@ -1,13 +1,13 @@
 'use strict';
 const sections = [
-  ['Overview', 'index.html', 'Pitch motion, current monitoring, motor shutdown and bench results'],
-  ['Block diagram', 'block-diagram.html', 'Signal paths, shunt, comparator, latch, fault bus and UART'],
+  ['Overview', 'index.html', 'Tool motor, current monitoring, local shutdown and bench results'],
+  ['Block diagram', 'block-diagram.html', 'Signal paths, shunt, comparator, latch, J3 fault output and J4 UART'],
   ['Component selection', 'components.html', 'DRV8871, PIC18F57Q43, MCP6002, LM393 and arm latch'],
   ['Bill of materials', 'bom.html', 'KiCad BOM, R7 substitution, D6 and branch fuses'],
   ['Schematic', 'schematic.html', 'Circuit, pin map, test points and schematic PDF'],
   ['Power budget', 'power-budget.html', 'Motor supply, logic supply, current sense gain and trip threshold'],
   ['Bench review', 'review.html', 'Motor test, LEDs, jumper settings, source code and HEX'],
-  ['Microcontroller Code', 'microcontroller-code.html', 'Individual hardware verification, bidirectional motor, buttons, PIC firmware ZIP and live checkoff'],
+  ['Microcontroller Code', 'microcontroller-code.html', 'SOLO100, J4 UART, PITCH reply, buttons, LEDs, motor demonstration and PIC firmware ZIP'],
   ['PCB design', 'pcb.html', 'Board photographs, layout, layers, DRC, KiCad and fabrication files'],
   ['Hardware V2.0', 'hardware-v2.html', 'Next revision, current trip, measurement and shared stop'],
   ['Resources', 'resources.html', 'Final MPLAB X project ZIP, SOLO100, schematic, Gerbers, drawings, power budget and BOM']
