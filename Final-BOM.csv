@@ -1,11 +1,11 @@
 ﻿Part Name/Description,Unit Quantity,Unit Prototype Cost,Total Prototype Cost,Unit Production Cost,Total Production Cost,Manufacturer,Manufacturer Part #,Vendor Link,Datasheet Link,Supplier,Supplier Part #,# Ordered,Date Ordered,# Received,Surplus,Schematic Reference Designators,Design and assembly notes
-"470 µF, 35 V bipolar capacitor, radial",1,,,,,Nichicon,UVP1V471MHD,,,,,,,,,C1,Bipolar design part. Fitted rating and polarity type unconfirmed.
-"330 nF / 25 V ceramic capacitor, 0805",1,,,,,,,,,,,,,,,C2,Design value. Replacement value unconfirmed.
+"470 µF, 35 V bipolar capacitor, radial",1,,,,,Nichicon,UVP1V471MHD,,,,,,,,,C1,"Assembly notes list 470 µF, 16 V polarized radial for bench testing. Fitted value has not been independently verified. Motor transient tolerance unverified."
+"330 nF / 25 V ceramic capacitor, 0805",1,,,,,,,,,,,,,,,C2,"Assembly notes list one 224K, 220 nF, 50 V X7R, 0805 for bench testing. Fitted value has not been independently verified."
 "100 nF / 16 V ceramic capacitor, 0805",9,,,,,,,,,,,,,,,"C3, C5, C8, C9, C10, C11, C12, C13, C14",
-"10 µF / 25 V ceramic capacitor, 1210",1,,,,,TDK,C3225X7R1E106K250AC,,,,,,,,,C4,Design part. Replacement value unconfirmed.
+"10 µF / 25 V ceramic capacitor, 1210",1,,,,,TDK,C3225X7R1E106K250AC,,,,,,,,,C4,"Assembly notes list one 106K, 10 µF, 25 V X5R, 0805 for bench testing. Fitted value has not been independently verified."
 "100 nF / 50 V ceramic capacitor, 0805",1,,,,,,,,,,,,,,,C6,
-"100 µF, 35 V bipolar capacitor, radial",1,,,,,Nichicon,UVP1V101MPD,,,,,,,,,C7,Bipolar design part. Fitted rating and polarity type unconfirmed.
-"2.2 µF / 16 V ceramic capacitor, 0805",1,,,,,,,,,,,,,,,C15,Design value. Replacement value unconfirmed.
+"100 µF, 35 V bipolar capacitor, radial",1,,,,,Nichicon,UVP1V101MPD,,,,,,,,,C7,"Assembly notes list 100 µF, 25 V polarized radial for bench testing. Fitted value has not been independently verified. Motor transient tolerance unverified."
+"2.2 µF / 16 V ceramic capacitor, 0805",1,,,,,,,,,,,,,,,C15,"Assembly notes list one 105K, 1 µF, 50 V X7R, 0805 for bench testing. Fitted value has not been independently verified."
 Input Schottky diode,1,0.71,0.71,,,Taiwan Semiconductor,1N5822,https://www.digikey.com/en/products/detail/taiwan-semiconductor-corporation/1N5822/7366597,,DigiKey,,,,,,D1,"DigiKey request, 2026-11-24. Paid price unknown."
 "Transient suppressor, SMB",1,0.49,0.49,,,Littelfuse,SMBJ15A,https://www.digikey.com/en/products/detail/littelfuse-inc/SMBJ15A/285980,,DigiKey,,,,,,D2,"DigiKey request, 2026-11-24. Paid price unknown."
 Reset isolation diode,1,0.56,0.56,,,onsemi,1N5819RLG,https://www.digikey.com/en/products/detail/onsemi/1N5819RLG/918061,,DigiKey,,,,,,D3,"DigiKey request, 2026-11-24. Paid price unknown."
