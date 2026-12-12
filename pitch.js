@@ -10,7 +10,7 @@ const sections = [
   ['Microcontroller Code', 'microcontroller-code.html', 'SOLO100, J4 UART, PITCH reply, buttons, LEDs, motor demonstration and PIC firmware ZIP'],
   ['PCB design', 'pcb.html', 'Board photographs, layout, layers, DRC, KiCad and fabrication files'],
   ['Hardware V2.0', 'hardware-v2.html', 'Next revision, current trip, measurement and shared stop'],
-  ['Resources', 'resources.html', 'MPLAB X project, SOLO100, 3D-printed enclosure and arm CAD, STEP, STL, Gerbers and BOM']
+  ['Resources', 'resources.html', 'MPLAB X project, SOLO100, robotic arm code, Python, 3D-printed enclosure, CAD, STEP, STL, Gerbers and BOM']
 ];
 const dialog = document.querySelector('#search-dialog');
 const query = document.querySelector('#query');
